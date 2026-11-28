@@ -17,5 +17,6 @@ BIO2105-Regression-Analysis/
 |-- BIO2105_Regression_Analysis.html
 `-- data/
 
+```
 ## View Online Report
 View Rat Growth Mixed-Design ANOVA Report on RPubs: ((http://rpubs.com/lykaes/1479332))
