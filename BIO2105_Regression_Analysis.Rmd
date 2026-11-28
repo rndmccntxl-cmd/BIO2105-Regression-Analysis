@@ -1,6 +1,6 @@
 ---
 title: "BIO2105: Biostatistics — Chapter 9: Regression Analysis (FA 12)"
-author: "Chavez, Ishi Santi V.; Lagaña, Alyssa Kaye L.; Quillope, Arabela Renee Florence M."
+author: "Chavez, Ishi Santi V.; Gamido, Dhen Angelo P. ; Lagaña, Alyssa Kaye L.; Quillope, Arabela Renee Florence M."
 subtitle: "Section 4 — Correlation, Simple Linear Regression, and Residual Diagnostics"
 date: "`r Sys.Date()`"
 output:
